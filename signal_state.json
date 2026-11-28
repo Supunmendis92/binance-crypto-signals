@@ -39,7 +39,7 @@
     "tp1_hit": false,
     "tp2_hit": false,
     "tp3_hit": false,
-    "completed": false
+    "completed": true
   },
   "SUIUSDT": {
     "signal": "SELL",
@@ -254,17 +254,17 @@
   },
   "AAVEUSDT": {
     "signal": "SELL",
-    "candle_time": 1795519799999,
-    "sent_time": 1795520460,
-    "entry": 94.81,
-    "stop_loss": 95.68642857142858,
-    "tp1": 93.93357142857143,
-    "tp2": 93.05714285714285,
-    "tp3": 92.18071428571429,
-    "tp1_hit": true,
-    "tp2_hit": true,
-    "tp3_hit": true,
-    "completed": true
+    "candle_time": 1795886999999,
+    "sent_time": 1795887741,
+    "entry": 92.43,
+    "stop_loss": 92.9025,
+    "tp1": 91.95750000000001,
+    "tp2": 91.48500000000001,
+    "tp3": 91.0125,
+    "tp1_hit": false,
+    "tp2_hit": false,
+    "tp3_hit": false,
+    "completed": false
   },
   "BTCUSDT": {
     "signal": "SELL",
@@ -282,17 +282,17 @@
   },
   "ARBUSDT": {
     "signal": "SELL",
-    "candle_time": 1794643199999,
-    "sent_time": 1794643752,
-    "entry": 0.1388,
-    "stop_loss": 0.14010714285714285,
-    "tp1": 0.13749285714285717,
-    "tp2": 0.1361857142857143,
-    "tp3": 0.13487857142857146,
-    "tp1_hit": true,
-    "tp2_hit": true,
-    "tp3_hit": true,
-    "completed": true
+    "candle_time": 1795886999999,
+    "sent_time": 1795887741,
+    "entry": 0.1107,
+    "stop_loss": 0.11136428571428572,
+    "tp1": 0.11003571428571429,
+    "tp2": 0.10937142857142859,
+    "tp3": 0.10870714285714288,
+    "tp1_hit": false,
+    "tp2_hit": false,
+    "tp3_hit": false,
+    "completed": false
   },
   "ATOMUSDT": {
     "signal": "SELL",
@@ -323,18 +323,18 @@
     "completed": true
   },
   "NEARUSDT": {
-    "signal": "BUY",
-    "candle_time": 1795405499999,
-    "sent_time": 1795406300,
-    "entry": 3.031,
-    "stop_loss": 2.995,
-    "tp1": 3.067,
-    "tp2": 3.103,
-    "tp3": 3.1390000000000002,
-    "tp1_hit": true,
-    "tp2_hit": true,
-    "tp3_hit": true,
-    "completed": true
+    "signal": "SELL",
+    "candle_time": 1795886999999,
+    "sent_time": 1795887741,
+    "entry": 2.935,
+    "stop_loss": 2.9556785714285714,
+    "tp1": 2.9143214285714287,
+    "tp2": 2.893642857142857,
+    "tp3": 2.8729642857142856,
+    "tp1_hit": false,
+    "tp2_hit": false,
+    "tp3_hit": false,
+    "completed": false
   },
   "TRXUSDT": {
     "signal": "SELL",
