@@ -261,7 +261,7 @@
     "tp1": 91.95750000000001,
     "tp2": 91.48500000000001,
     "tp3": 91.0125,
-    "tp1_hit": false,
+    "tp1_hit": true,
     "tp2_hit": false,
     "tp3_hit": false,
     "completed": false
@@ -338,16 +338,16 @@
   },
   "TRXUSDT": {
     "signal": "SELL",
-    "candle_time": 1794008699999,
-    "sent_time": 1794008973,
-    "entry": 0.3185,
-    "stop_loss": 0.3187785714285714,
-    "tp1": 0.3182214285714286,
-    "tp2": 0.3179428571428572,
-    "tp3": 0.31766428571428573,
-    "tp1_hit": true,
-    "tp2_hit": true,
-    "tp3_hit": true,
-    "completed": true
+    "candle_time": 1795905899999,
+    "sent_time": 1795906661,
+    "entry": 0.2994,
+    "stop_loss": 0.2997214285714286,
+    "tp1": 0.2990785714285714,
+    "tp2": 0.29875714285714283,
+    "tp3": 0.2984357142857143,
+    "tp1_hit": false,
+    "tp2_hit": false,
+    "tp3_hit": false,
+    "completed": false
   }
 }
