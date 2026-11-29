@@ -43,17 +43,17 @@
   },
   "SUIUSDT": {
     "signal": "SELL",
-    "candle_time": 1794820499999,
-    "sent_time": 1794821281,
-    "entry": 0.7157,
-    "stop_loss": 0.7225785714285714,
-    "tp1": 0.7088214285714286,
-    "tp2": 0.7019428571428571,
-    "tp3": 0.6950642857142857,
+    "candle_time": 1795922999999,
+    "sent_time": 1795923511,
+    "entry": 0.6505,
+    "stop_loss": 0.6534892857142857,
+    "tp1": 0.6475107142857143,
+    "tp2": 0.6445214285714285,
+    "tp3": 0.6415321428571428,
     "tp1_hit": false,
     "tp2_hit": false,
     "tp3_hit": false,
-    "completed": true
+    "completed": false
   },
   "AVAXUSDT": {
     "signal": "SELL",
@@ -226,17 +226,17 @@
   },
   "ETCUSDT": {
     "signal": "SELL",
-    "candle_time": 1794483899999,
-    "sent_time": 1794484519,
-    "entry": 6.59,
-    "stop_loss": 6.62,
-    "tp1": 6.56,
-    "tp2": 6.53,
-    "tp3": 6.5,
+    "candle_time": 1795922999999,
+    "sent_time": 1795923511,
+    "entry": 5.66,
+    "stop_loss": 5.685714285714286,
+    "tp1": 5.634285714285714,
+    "tp2": 5.6085714285714285,
+    "tp3": 5.582857142857143,
     "tp1_hit": false,
     "tp2_hit": false,
     "tp3_hit": false,
-    "completed": true
+    "completed": false
   },
   "FILUSDT": {
     "signal": "SELL",
@@ -275,7 +275,7 @@
     "tp1": 59336.70714285714,
     "tp2": 59062.49428571429,
     "tp3": 58788.281428571434,
-    "tp1_hit": false,
+    "tp1_hit": true,
     "tp2_hit": false,
     "tp3_hit": false,
     "completed": false
