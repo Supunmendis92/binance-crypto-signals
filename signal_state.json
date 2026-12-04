@@ -1,17 +1,17 @@
 {
   "ETHUSDT": {
-    "signal": "BUY",
-    "candle_time": 1795405499999,
-    "sent_time": 1795406300,
-    "entry": 1732.76,
-    "stop_loss": 1716.0007142857144,
-    "tp1": 1749.5192857142856,
-    "tp2": 1766.2785714285715,
-    "tp3": 1783.037857142857,
-    "tp1_hit": true,
-    "tp2_hit": true,
-    "tp3_hit": true,
-    "completed": true
+    "signal": "SELL",
+    "candle_time": 1796408099999,
+    "sent_time": 1796408600,
+    "entry": 1546.64,
+    "stop_loss": 1565.9814285714288,
+    "tp1": 1527.2985714285714,
+    "tp2": 1507.957142857143,
+    "tp3": 1488.6157142857144,
+    "tp1_hit": false,
+    "tp2_hit": false,
+    "tp3_hit": false,
+    "completed": false
   },
   "XRPUSDT": {
     "signal": "SELL",
@@ -123,7 +123,7 @@
     "tp1_hit": true,
     "tp2_hit": false,
     "tp3_hit": false,
-    "completed": false
+    "completed": true
   },
   "INJUSDT": {
     "signal": "BUY",
@@ -183,18 +183,18 @@
     "completed": true
   },
   "APTUSDT": {
-    "signal": "BUY",
-    "candle_time": 1796092199999,
-    "sent_time": 1796092764,
-    "entry": 0.3918,
-    "stop_loss": 0.38793214285714284,
-    "tp1": 0.3956678571428571,
-    "tp2": 0.39953571428571427,
-    "tp3": 0.4034035714285714,
+    "signal": "SELL",
+    "candle_time": 1796408099999,
+    "sent_time": 1796408600,
+    "entry": 0.3648,
+    "stop_loss": 0.371325,
+    "tp1": 0.358275,
+    "tp2": 0.35175000000000006,
+    "tp3": 0.34522500000000006,
     "tp1_hit": false,
     "tp2_hit": false,
     "tp3_hit": false,
-    "completed": true
+    "completed": false
   },
   "SEIUSDT": {
     "signal": "SELL",
@@ -205,7 +205,7 @@
     "tp1": 0.033140357142857145,
     "tp2": 0.032590714285714285,
     "tp3": 0.03204107142857143,
-    "tp1_hit": false,
+    "tp1_hit": true,
     "tp2_hit": false,
     "tp3_hit": false,
     "completed": false
@@ -233,8 +233,8 @@
     "tp1": 5.126785714285715,
     "tp2": 5.0635714285714295,
     "tp3": 5.000357142857143,
-    "tp1_hit": false,
-    "tp2_hit": false,
+    "tp1_hit": true,
+    "tp2_hit": true,
     "tp3_hit": false,
     "completed": false
   },
@@ -290,7 +290,7 @@
     "tp2": 0.12122142857142858,
     "tp3": 0.12318214285714287,
     "tp1_hit": true,
-    "tp2_hit": false,
+    "tp2_hit": true,
     "tp3_hit": false,
     "completed": false
   },
