@@ -226,17 +226,17 @@
   },
   "ETCUSDT": {
     "signal": "SELL",
-    "candle_time": 1795922999999,
-    "sent_time": 1795923511,
-    "entry": 5.66,
-    "stop_loss": 5.685714285714286,
-    "tp1": 5.634285714285714,
-    "tp2": 5.6085714285714285,
-    "tp3": 5.582857142857143,
-    "tp1_hit": true,
+    "candle_time": 1796376599999,
+    "sent_time": 1796377040,
+    "entry": 5.19,
+    "stop_loss": 5.253214285714286,
+    "tp1": 5.126785714285715,
+    "tp2": 5.0635714285714295,
+    "tp3": 5.000357142857143,
+    "tp1_hit": false,
     "tp2_hit": false,
     "tp3_hit": false,
-    "completed": true
+    "completed": false
   },
   "FILUSDT": {
     "signal": "BUY",
