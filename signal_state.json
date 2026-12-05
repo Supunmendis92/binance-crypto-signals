@@ -8,10 +8,10 @@
     "tp1": 1527.2985714285714,
     "tp2": 1507.957142857143,
     "tp3": 1488.6157142857144,
-    "tp1_hit": false,
-    "tp2_hit": false,
-    "tp3_hit": false,
-    "completed": false
+    "tp1_hit": true,
+    "tp2_hit": true,
+    "tp3_hit": true,
+    "completed": true
   },
   "XRPUSDT": {
     "signal": "SELL",
@@ -191,10 +191,10 @@
     "tp1": 0.358275,
     "tp2": 0.35175000000000006,
     "tp3": 0.34522500000000006,
-    "tp1_hit": false,
-    "tp2_hit": false,
-    "tp3_hit": false,
-    "completed": false
+    "tp1_hit": true,
+    "tp2_hit": true,
+    "tp3_hit": true,
+    "completed": true
   },
   "SEIUSDT": {
     "signal": "SELL",
@@ -206,9 +206,9 @@
     "tp2": 0.032590714285714285,
     "tp3": 0.03204107142857143,
     "tp1_hit": true,
-    "tp2_hit": false,
-    "tp3_hit": false,
-    "completed": false
+    "tp2_hit": true,
+    "tp3_hit": true,
+    "completed": true
   },
   "SOLUSDT": {
     "signal": "BUY",
@@ -235,8 +235,8 @@
     "tp3": 5.000357142857143,
     "tp1_hit": true,
     "tp2_hit": true,
-    "tp3_hit": false,
-    "completed": false
+    "tp3_hit": true,
+    "completed": true
   },
   "FILUSDT": {
     "signal": "BUY",
@@ -292,7 +292,7 @@
     "tp1_hit": true,
     "tp2_hit": true,
     "tp3_hit": false,
-    "completed": false
+    "completed": true
   },
   "ATOMUSDT": {
     "signal": "SELL",
