@@ -14,18 +14,18 @@
     "completed": true
   },
   "XRPUSDT": {
-    "signal": "SELL",
-    "candle_time": 1796040899999,
-    "sent_time": 1796040975,
-    "entry": 0.9375,
-    "stop_loss": 0.9428357142857143,
-    "tp1": 0.9321642857142857,
-    "tp2": 0.9268285714285714,
-    "tp3": 0.9214928571428571,
+    "signal": "BUY",
+    "candle_time": 1796876999999,
+    "sent_time": 1796877159,
+    "entry": 0.8116,
+    "stop_loss": 0.8059642857142857,
+    "tp1": 0.8172357142857143,
+    "tp2": 0.8228714285714286,
+    "tp3": 0.8285071428571429,
     "tp1_hit": false,
     "tp2_hit": false,
     "tp3_hit": false,
-    "completed": true
+    "completed": false
   },
   "BNBUSDT": {
     "signal": "SELL",
@@ -42,18 +42,18 @@
     "completed": true
   },
   "SUIUSDT": {
-    "signal": "SELL",
-    "candle_time": 1796040899999,
-    "sent_time": 1796040975,
-    "entry": 0.6507,
-    "stop_loss": 0.6549857142857143,
-    "tp1": 0.6464142857142856,
-    "tp2": 0.6421285714285714,
-    "tp3": 0.637842857142857,
+    "signal": "BUY",
+    "candle_time": 1796876999999,
+    "sent_time": 1796877159,
+    "entry": 0.5992,
+    "stop_loss": 0.5946892857142857,
+    "tp1": 0.6037107142857142,
+    "tp2": 0.6082214285714285,
+    "tp3": 0.6127321428571428,
     "tp1_hit": false,
     "tp2_hit": false,
     "tp3_hit": false,
-    "completed": true
+    "completed": false
   },
   "AVAXUSDT": {
     "signal": "SELL",
@@ -98,18 +98,18 @@
     "completed": true
   },
   "DOTUSDT": {
-    "signal": "SELL",
-    "candle_time": 1796615999999,
-    "sent_time": 1796616133,
-    "entry": 0.519,
-    "stop_loss": 0.5245714285714286,
-    "tp1": 0.5134285714285715,
-    "tp2": 0.5078571428571429,
-    "tp3": 0.5022857142857143,
+    "signal": "BUY",
+    "candle_time": 1796876999999,
+    "sent_time": 1796877159,
+    "entry": 0.543,
+    "stop_loss": 0.5376428571428572,
+    "tp1": 0.5483571428571429,
+    "tp2": 0.5537142857142857,
+    "tp3": 0.5590714285714287,
     "tp1_hit": false,
     "tp2_hit": false,
     "tp3_hit": false,
-    "completed": true
+    "completed": false
   },
   "OPUSDT": {
     "signal": "BUY",
