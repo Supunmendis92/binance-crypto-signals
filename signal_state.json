@@ -281,18 +281,18 @@
     "completed": true
   },
   "ARBUSDT": {
-    "signal": "BUY",
-    "candle_time": 1796092199999,
-    "sent_time": 1796092764,
-    "entry": 0.1173,
-    "stop_loss": 0.11533928571428571,
-    "tp1": 0.11926071428571429,
-    "tp2": 0.12122142857142858,
-    "tp3": 0.12318214285714287,
-    "tp1_hit": true,
-    "tp2_hit": true,
+    "signal": "SELL",
+    "candle_time": 1797101099999,
+    "sent_time": 1797101511,
+    "entry": 0.0976,
+    "stop_loss": 0.0982857142857143,
+    "tp1": 0.09691428571428572,
+    "tp2": 0.09622857142857144,
+    "tp3": 0.09554285714285715,
+    "tp1_hit": false,
+    "tp2_hit": false,
     "tp3_hit": false,
-    "completed": true
+    "completed": false
   },
   "ATOMUSDT": {
     "signal": "BUY",
@@ -331,7 +331,7 @@
     "tp1": 2.5260714285714285,
     "tp2": 2.503142857142857,
     "tp3": 2.4802142857142857,
-    "tp1_hit": false,
+    "tp1_hit": true,
     "tp2_hit": false,
     "tp3_hit": false,
     "completed": false
