@@ -8,7 +8,7 @@
     "tp1": 1480.4467857142856,
     "tp2": 1499.3435714285713,
     "tp3": 1518.240357142857,
-    "tp1_hit": false,
+    "tp1_hit": true,
     "tp2_hit": false,
     "tp3_hit": false,
     "completed": false
@@ -22,7 +22,7 @@
     "tp1": 0.7765000000000001,
     "tp2": 0.7843000000000001,
     "tp3": 0.7921000000000001,
-    "tp1_hit": false,
+    "tp1_hit": true,
     "tp2_hit": false,
     "tp3_hit": false,
     "completed": false
@@ -50,7 +50,7 @@
     "tp1": 0.57305,
     "tp2": 0.5792,
     "tp3": 0.58535,
-    "tp1_hit": false,
+    "tp1_hit": true,
     "tp2_hit": false,
     "tp3_hit": false,
     "completed": false
@@ -78,7 +78,7 @@
     "tp1": 7.581535714285715,
     "tp2": 7.657071428571429,
     "tp3": 7.732607142857144,
-    "tp1_hit": false,
+    "tp1_hit": true,
     "tp2_hit": false,
     "tp3_hit": false,
     "completed": false
@@ -92,7 +92,7 @@
     "tp1": 0.04703285714285715,
     "tp2": 0.04749571428571429,
     "tp3": 0.047958571428571434,
-    "tp1_hit": false,
+    "tp1_hit": true,
     "tp2_hit": false,
     "tp3_hit": false,
     "completed": false
@@ -219,7 +219,7 @@
     "tp1": 57.73892857142857,
     "tp2": 58.277857142857144,
     "tp3": 58.81678571428572,
-    "tp1_hit": false,
+    "tp1_hit": true,
     "tp2_hit": false,
     "tp3_hit": false,
     "completed": false
