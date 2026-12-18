@@ -79,7 +79,7 @@
     "tp2": 7.657071428571429,
     "tp3": 7.732607142857144,
     "tp1_hit": true,
-    "tp2_hit": false,
+    "tp2_hit": true,
     "tp3_hit": false,
     "completed": false
   },
@@ -140,18 +140,18 @@
     "completed": true
   },
   "UNIUSDT": {
-    "signal": "SELL",
-    "candle_time": 1797432299999,
-    "sent_time": 1797433107,
-    "entry": 3.769,
-    "stop_loss": 3.8056428571428573,
-    "tp1": 3.732357142857143,
-    "tp2": 3.6957142857142857,
-    "tp3": 3.6590714285714285,
+    "signal": "BUY",
+    "candle_time": 1797607799999,
+    "sent_time": 1797608103,
+    "entry": 4.095,
+    "stop_loss": 4.047535714285714,
+    "tp1": 4.1424642857142855,
+    "tp2": 4.189928571428571,
+    "tp3": 4.237392857142856,
     "tp1_hit": false,
     "tp2_hit": false,
     "tp3_hit": false,
-    "completed": true
+    "completed": false
   },
   "last_status_time": 1790825676,
   "LTCUSDT": {
@@ -177,7 +177,7 @@
     "tp1": 175.00357142857143,
     "tp2": 174.00714285714287,
     "tp3": 173.0107142857143,
-    "tp1_hit": false,
+    "tp1_hit": true,
     "tp2_hit": false,
     "tp3_hit": false,
     "completed": false
