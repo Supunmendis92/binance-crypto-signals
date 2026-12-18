@@ -51,9 +51,9 @@
     "tp2": 0.5792,
     "tp3": 0.58535,
     "tp1_hit": true,
-    "tp2_hit": false,
-    "tp3_hit": false,
-    "completed": false
+    "tp2_hit": true,
+    "tp3_hit": true,
+    "completed": true
   },
   "AVAXUSDT": {
     "signal": "SELL",
@@ -80,8 +80,8 @@
     "tp3": 7.732607142857144,
     "tp1_hit": true,
     "tp2_hit": true,
-    "tp3_hit": false,
-    "completed": false
+    "tp3_hit": true,
+    "completed": true
   },
   "DOGEUSDT": {
     "signal": "BUY",
@@ -148,10 +148,10 @@
     "tp1": 4.1424642857142855,
     "tp2": 4.189928571428571,
     "tp3": 4.237392857142856,
-    "tp1_hit": false,
-    "tp2_hit": false,
-    "tp3_hit": false,
-    "completed": false
+    "tp1_hit": true,
+    "tp2_hit": true,
+    "tp3_hit": true,
+    "completed": true
   },
   "last_status_time": 1790825676,
   "LTCUSDT": {
@@ -180,7 +180,7 @@
     "tp1_hit": true,
     "tp2_hit": false,
     "tp3_hit": false,
-    "completed": false
+    "completed": true
   },
   "APTUSDT": {
     "signal": "SELL",
@@ -212,31 +212,31 @@
   },
   "SOLUSDT": {
     "signal": "BUY",
-    "candle_time": 1797521399999,
-    "sent_time": 1797522277,
-    "entry": 57.2,
-    "stop_loss": 56.66107142857143,
-    "tp1": 57.73892857142857,
-    "tp2": 58.277857142857144,
-    "tp3": 58.81678571428572,
-    "tp1_hit": true,
+    "candle_time": 1797623999999,
+    "sent_time": 1797624135,
+    "entry": 57.66,
+    "stop_loss": 57.11035714285714,
+    "tp1": 58.20964285714285,
+    "tp2": 58.75928571428572,
+    "tp3": 59.308928571428574,
+    "tp1_hit": false,
     "tp2_hit": false,
     "tp3_hit": false,
-    "completed": true
+    "completed": false
   },
   "ETCUSDT": {
     "signal": "BUY",
-    "candle_time": 1796615999999,
-    "sent_time": 1796616133,
-    "entry": 4.66,
-    "stop_loss": 4.610714285714286,
-    "tp1": 4.7092857142857145,
-    "tp2": 4.758571428571429,
-    "tp3": 4.807857142857142,
-    "tp1_hit": true,
-    "tp2_hit": true,
+    "candle_time": 1797623999999,
+    "sent_time": 1797624135,
+    "entry": 4.81,
+    "stop_loss": 4.777857142857142,
+    "tp1": 4.842142857142857,
+    "tp2": 4.874285714285714,
+    "tp3": 4.90642857142857,
+    "tp1_hit": false,
+    "tp2_hit": false,
     "tp3_hit": false,
-    "completed": true
+    "completed": false
   },
   "FILUSDT": {
     "signal": "BUY",
