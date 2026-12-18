@@ -233,7 +233,7 @@
     "tp1": 4.842142857142857,
     "tp2": 4.874285714285714,
     "tp3": 4.90642857142857,
-    "tp1_hit": false,
+    "tp1_hit": true,
     "tp2_hit": false,
     "tp3_hit": false,
     "completed": false
