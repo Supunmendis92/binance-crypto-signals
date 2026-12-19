@@ -106,7 +106,7 @@
     "tp1": 0.5885714285714285,
     "tp2": 0.5971428571428571,
     "tp3": 0.6057142857142856,
-    "tp1_hit": false,
+    "tp1_hit": true,
     "tp2_hit": false,
     "tp3_hit": false,
     "completed": false
@@ -219,10 +219,10 @@
     "tp1": 58.20964285714285,
     "tp2": 58.75928571428572,
     "tp3": 59.308928571428574,
-    "tp1_hit": false,
-    "tp2_hit": false,
-    "tp3_hit": false,
-    "completed": false
+    "tp1_hit": true,
+    "tp2_hit": true,
+    "tp3_hit": true,
+    "completed": true
   },
   "ETCUSDT": {
     "signal": "BUY",
@@ -234,9 +234,9 @@
     "tp2": 4.874285714285714,
     "tp3": 4.90642857142857,
     "tp1_hit": true,
-    "tp2_hit": false,
-    "tp3_hit": false,
-    "completed": false
+    "tp2_hit": true,
+    "tp3_hit": true,
+    "completed": true
   },
   "FILUSDT": {
     "signal": "BUY",
