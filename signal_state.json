@@ -107,7 +107,7 @@
     "tp2": 0.5971428571428571,
     "tp3": 0.6057142857142856,
     "tp1_hit": true,
-    "tp2_hit": false,
+    "tp2_hit": true,
     "tp3_hit": false,
     "completed": false
   },
@@ -197,18 +197,18 @@
     "completed": true
   },
   "SEIUSDT": {
-    "signal": "SELL",
-    "candle_time": 1796320799999,
-    "sent_time": 1796320950,
-    "entry": 0.03369,
-    "stop_loss": 0.03423964285714285,
-    "tp1": 0.033140357142857145,
-    "tp2": 0.032590714285714285,
-    "tp3": 0.03204107142857143,
-    "tp1_hit": true,
-    "tp2_hit": true,
-    "tp3_hit": true,
-    "completed": true
+    "signal": "BUY",
+    "candle_time": 1797668999999,
+    "sent_time": 1797669539,
+    "entry": 0.03166,
+    "stop_loss": 0.031442500000000005,
+    "tp1": 0.031877499999999996,
+    "tp2": 0.032095,
+    "tp3": 0.032312499999999994,
+    "tp1_hit": false,
+    "tp2_hit": false,
+    "tp3_hit": false,
+    "completed": false
   },
   "SOLUSDT": {
     "signal": "BUY",
@@ -253,18 +253,18 @@
     "completed": true
   },
   "AAVEUSDT": {
-    "signal": "SELL",
-    "candle_time": 1795886999999,
-    "sent_time": 1795887741,
-    "entry": 92.43,
-    "stop_loss": 92.9025,
-    "tp1": 91.95750000000001,
-    "tp2": 91.48500000000001,
-    "tp3": 91.0125,
-    "tp1_hit": true,
-    "tp2_hit": true,
+    "signal": "BUY",
+    "candle_time": 1797668999999,
+    "sent_time": 1797669539,
+    "entry": 96.7,
+    "stop_loss": 96.10428571428572,
+    "tp1": 97.29571428571428,
+    "tp2": 97.89142857142858,
+    "tp3": 98.48714285714286,
+    "tp1_hit": false,
+    "tp2_hit": false,
     "tp3_hit": false,
-    "completed": true
+    "completed": false
   },
   "BTCUSDT": {
     "signal": "SELL",
