@@ -309,18 +309,18 @@
     "completed": true
   },
   "ADAUSDT": {
-    "signal": "SELL",
-    "candle_time": 1795229099999,
-    "sent_time": 1795229936,
-    "entry": 0.1425,
-    "stop_loss": 0.14349642857142855,
-    "tp1": 0.14150357142857142,
-    "tp2": 0.14050714285714283,
-    "tp3": 0.13951071428571427,
-    "tp1_hit": true,
-    "tp2_hit": true,
+    "signal": "BUY",
+    "candle_time": 1797796799999,
+    "sent_time": 1797797063,
+    "entry": 0.1338,
+    "stop_loss": 0.13300714285714285,
+    "tp1": 0.13459285714285715,
+    "tp2": 0.1353857142857143,
+    "tp3": 0.13617857142857143,
+    "tp1_hit": false,
+    "tp2_hit": false,
     "tp3_hit": false,
-    "completed": true
+    "completed": false
   },
   "NEARUSDT": {
     "signal": "SELL",
