@@ -192,9 +192,9 @@
     "tp2": 0.34997857142857136,
     "tp3": 0.3462178571428571,
     "tp1_hit": true,
-    "tp2_hit": false,
-    "tp3_hit": false,
-    "completed": false
+    "tp2_hit": true,
+    "tp3_hit": true,
+    "completed": true
   },
   "SEIUSDT": {
     "signal": "BUY",
@@ -261,8 +261,8 @@
     "tp1": 92.65071428571429,
     "tp2": 92.00142857142858,
     "tp3": 91.35214285714285,
-    "tp1_hit": false,
-    "tp2_hit": false,
+    "tp1_hit": true,
+    "tp2_hit": true,
     "tp3_hit": false,
     "completed": false
   },
@@ -332,9 +332,9 @@
     "tp2": 2.237,
     "tp3": 2.2040000000000006,
     "tp1_hit": true,
-    "tp2_hit": false,
-    "tp3_hit": false,
-    "completed": false
+    "tp2_hit": true,
+    "tp3_hit": true,
+    "completed": true
   },
   "TRXUSDT": {
     "signal": "SELL",
