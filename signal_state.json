@@ -14,18 +14,18 @@
     "completed": true
   },
   "XRPUSDT": {
-    "signal": "BUY",
-    "candle_time": 1797521399999,
-    "sent_time": 1797522277,
-    "entry": 0.7687,
-    "stop_loss": 0.7609,
-    "tp1": 0.7765000000000001,
-    "tp2": 0.7843000000000001,
-    "tp3": 0.7921000000000001,
-    "tp1_hit": true,
+    "signal": "SELL",
+    "candle_time": 1797903899999,
+    "sent_time": 1797904053,
+    "entry": 0.7494,
+    "stop_loss": 0.7527964285714285,
+    "tp1": 0.7460035714285714,
+    "tp2": 0.7426071428571428,
+    "tp3": 0.7392107142857143,
+    "tp1_hit": false,
     "tp2_hit": false,
     "tp3_hit": false,
-    "completed": true
+    "completed": false
   },
   "BNBUSDT": {
     "signal": "BUY",
@@ -268,17 +268,17 @@
   },
   "BTCUSDT": {
     "signal": "SELL",
-    "candle_time": 1797432299999,
-    "sent_time": 1797433107,
-    "entry": 43452.21,
-    "stop_loss": 43847.59821428572,
-    "tp1": 43056.82178571428,
-    "tp2": 42661.43357142857,
-    "tp3": 42266.04535714285,
+    "candle_time": 1797903899999,
+    "sent_time": 1797904053,
+    "entry": 44844.78,
+    "stop_loss": 45052.98321428571,
+    "tp1": 44636.576785714286,
+    "tp2": 44428.37357142857,
+    "tp3": 44220.17035714285,
     "tp1_hit": false,
     "tp2_hit": false,
     "tp3_hit": false,
-    "completed": true
+    "completed": false
   },
   "ARBUSDT": {
     "signal": "BUY",
@@ -295,18 +295,18 @@
     "completed": true
   },
   "ATOMUSDT": {
-    "signal": "BUY",
-    "candle_time": 1796615999999,
-    "sent_time": 1796616133,
-    "entry": 1.059,
-    "stop_loss": 1.0489285714285712,
-    "tp1": 1.0690714285714287,
-    "tp2": 1.0791428571428572,
-    "tp3": 1.089214285714286,
+    "signal": "SELL",
+    "candle_time": 1797903899999,
+    "sent_time": 1797904053,
+    "entry": 0.893,
+    "stop_loss": 0.8981428571428571,
+    "tp1": 0.8878571428571429,
+    "tp2": 0.8827142857142857,
+    "tp3": 0.8775714285714286,
     "tp1_hit": false,
     "tp2_hit": false,
     "tp3_hit": false,
-    "completed": true
+    "completed": false
   },
   "ADAUSDT": {
     "signal": "BUY",
@@ -324,17 +324,17 @@
   },
   "NEARUSDT": {
     "signal": "SELL",
-    "candle_time": 1797808499999,
-    "sent_time": 1797809283,
-    "entry": 2.303,
-    "stop_loss": 2.336,
-    "tp1": 2.27,
-    "tp2": 2.237,
-    "tp3": 2.2040000000000006,
-    "tp1_hit": true,
-    "tp2_hit": true,
-    "tp3_hit": true,
-    "completed": true
+    "candle_time": 1797903899999,
+    "sent_time": 1797904053,
+    "entry": 2.145,
+    "stop_loss": 2.1609642857142854,
+    "tp1": 2.1290357142857146,
+    "tp2": 2.1130714285714287,
+    "tp3": 2.0971071428571433,
+    "tp1_hit": false,
+    "tp2_hit": false,
+    "tp3_hit": false,
+    "completed": false
   },
   "TRXUSDT": {
     "signal": "SELL",
