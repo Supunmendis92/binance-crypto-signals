@@ -57,17 +57,17 @@
   },
   "AVAXUSDT": {
     "signal": "BUY",
-    "candle_time": 1798096499999,
-    "sent_time": 1798096603,
-    "entry": 5.863,
-    "stop_loss": 5.833857142857144,
-    "tp1": 5.892142857142857,
-    "tp2": 5.921285714285714,
-    "tp3": 5.950428571428571,
-    "tp1_hit": true,
-    "tp2_hit": true,
-    "tp3_hit": true,
-    "completed": true
+    "candle_time": 1798158599999,
+    "sent_time": 1798159216,
+    "entry": 5.963,
+    "stop_loss": 5.923571428571429,
+    "tp1": 6.002428571428571,
+    "tp2": 6.041857142857143,
+    "tp3": 6.081285714285714,
+    "tp1_hit": false,
+    "tp2_hit": false,
+    "tp3_hit": false,
+    "completed": false
   },
   "LINKUSDT": {
     "signal": "SELL",
