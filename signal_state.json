@@ -222,7 +222,7 @@
     "tp1_hit": false,
     "tp2_hit": false,
     "tp3_hit": false,
-    "completed": false
+    "completed": true
   },
   "ETCUSDT": {
     "signal": "SELL",
@@ -289,10 +289,10 @@
     "tp1": 0.10343571428571428,
     "tp2": 0.10277142857142857,
     "tp3": 0.10210714285714284,
-    "tp1_hit": false,
-    "tp2_hit": false,
-    "tp3_hit": false,
-    "completed": false
+    "tp1_hit": true,
+    "tp2_hit": true,
+    "tp3_hit": true,
+    "completed": true
   },
   "ATOMUSDT": {
     "signal": "SELL",
