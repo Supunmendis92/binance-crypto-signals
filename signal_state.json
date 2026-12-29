@@ -28,18 +28,18 @@
     "completed": true
   },
   "BNBUSDT": {
-    "signal": "BUY",
-    "candle_time": 1797725699999,
-    "sent_time": 1797726576,
-    "entry": 453.1,
-    "stop_loss": 451.1928571428572,
-    "tp1": 455.00714285714287,
-    "tp2": 456.91428571428577,
-    "tp3": 458.8214285714286,
+    "signal": "SELL",
+    "candle_time": 1798543799999,
+    "sent_time": 1798544544,
+    "entry": 460.2,
+    "stop_loss": 462.25714285714287,
+    "tp1": 458.1428571428571,
+    "tp2": 456.0857142857143,
+    "tp3": 454.0285714285714,
     "tp1_hit": false,
     "tp2_hit": false,
     "tp3_hit": false,
-    "completed": true
+    "completed": false
   },
   "SUIUSDT": {
     "signal": "SELL",
