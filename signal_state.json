@@ -155,18 +155,18 @@
   },
   "last_status_time": 1790825676,
   "LTCUSDT": {
-    "signal": "BUY",
-    "candle_time": 1798181999999,
-    "sent_time": 1798182112,
-    "entry": 42.49,
-    "stop_loss": 42.291785714285716,
-    "tp1": 42.68821428571429,
-    "tp2": 42.886428571428574,
-    "tp3": 43.08464285714286,
+    "signal": "SELL",
+    "candle_time": 1798591499999,
+    "sent_time": 1798591710,
+    "entry": 39.4,
+    "stop_loss": 39.66464285714286,
+    "tp1": 39.13535714285714,
+    "tp2": 38.87071428571428,
+    "tp3": 38.60607142857142,
     "tp1_hit": false,
     "tp2_hit": false,
     "tp3_hit": false,
-    "completed": true
+    "completed": false
   },
   "BCHUSDT": {
     "signal": "SELL",
