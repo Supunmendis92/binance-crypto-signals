@@ -85,17 +85,17 @@
   },
   "DOGEUSDT": {
     "signal": "SELL",
-    "candle_time": 1798491599999,
-    "sent_time": 1798491855,
-    "entry": 0.04694,
-    "stop_loss": 0.047195,
-    "tp1": 0.046685000000000004,
-    "tp2": 0.046430000000000006,
-    "tp3": 0.04617500000000001,
+    "candle_time": 1798829999999,
+    "sent_time": 1798829993,
+    "entry": 0.04606,
+    "stop_loss": 0.046346071428571424,
+    "tp1": 0.04577392857142857,
+    "tp2": 0.04548785714285714,
+    "tp3": 0.045201785714285715,
     "tp1_hit": false,
     "tp2_hit": false,
     "tp3_hit": false,
-    "completed": true
+    "completed": false
   },
   "DOTUSDT": {
     "signal": "BUY",
