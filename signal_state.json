@@ -92,10 +92,10 @@
     "tp1": 0.04577392857142857,
     "tp2": 0.04548785714285714,
     "tp3": 0.045201785714285715,
-    "tp1_hit": false,
-    "tp2_hit": false,
-    "tp3_hit": false,
-    "completed": false
+    "tp1_hit": true,
+    "tp2_hit": true,
+    "tp3_hit": true,
+    "completed": true
   },
   "DOTUSDT": {
     "signal": "BUY",
